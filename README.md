@@ -17,6 +17,7 @@ A collection of SEO testing and Performance analysis tools for Web developers
   <li>Dareboost:https://www.dareboost.com/</li>
   <li>Varvy SEO|Pagespeed|Mobile Test:https://varvy.com/</li>
   <li>URL Analyser:https://gtmetrix.com</li>
+  <li>Sitewalk (technical SEO audit in ChatGPT):https://sitewalkseo.com/</li>
  
 </ul>
 
