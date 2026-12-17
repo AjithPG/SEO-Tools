@@ -71,6 +71,7 @@ A collection of SEO testing and Performance analysis tools for Web developers
   <ul>
     <li>MicroData Schema Test:https://schema.org/docs/gs.html</li>  
     <li>JSON-LD Schema Generator For SEO:https://hallanalysis.com/json-ld-generator/</li>
+    <li>VideoObject JSON-LD & Video Sitemap XML Schema Generator:https://www.spokesx.com/tools/video-seo-schema-generator</li>
   </ul>
    <h4>Structured Data Testing</h4>
   <ul>
