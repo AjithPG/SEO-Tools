@@ -17,6 +17,7 @@ A collection of SEO testing and Performance analysis tools for Web developers
   <li>Dareboost:https://www.dareboost.com/</li>
   <li>Varvy SEO|Pagespeed|Mobile Test:https://varvy.com/</li>
   <li>URL Analyser:https://gtmetrix.com</li>
+  <li>AgencyX Website SEO Checker:https://agencyx.dev/tools/website-seo-checker</li>
  
 </ul>
 
