@@ -117,6 +117,7 @@ A collection of SEO testing and Performance analysis tools for Web developers
    <h4>Brokenlink Checker</h4>
   <ul>
     <li>Redirect checker:https://www.redirect-checker.org/</li>
+    <li>QuickSummit Redirect Map Checker:https://quicksummit.net/redirect-map-checker/</li>
   </ul>
   
      
